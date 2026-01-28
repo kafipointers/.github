@@ -1,4 +1,4 @@
-# 🚀 Kafipointers
+# 🚀 Kafi Pointers
 
 We’re indie hackers building **practical, production-ready**
 libraries, tools, and developer infrastructure used in real-world systems.
